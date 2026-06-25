@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 200">
+  <rect width="500" height="200" fill="transparent" />
+  <text x="250" y="115" font-family="Georgia, serif" font-size="55" font-weight="900" fill="#000000" text-anchor="middle" letter-spacing="1">ROYAL ENFIELD</text>
+  <line x1="80" y1="140" x2="420" y2="140" stroke="#FF0000" stroke-width="4"/>
+</svg>

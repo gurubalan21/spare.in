@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #3B0060;
+  --color-secondary: #FF2E63;
+  
+  --font-poppins: "Poppins", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-montserrat bg-gray-50 text-gray-900;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-poppins font-semibold;
+  }
+}
+
+@layer components {
+  .glass-card {
+    @apply bg-white/70 backdrop-blur-md border border-white/20 shadow-lg rounded-2xl;
+  }
+  .neon-hover {
+    @apply transition-all duration-300 hover:shadow-[0_0_15px_rgba(0,200,255,0.5)] hover:-translate-y-1;
+  }
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-lg font-medium transition-all hover:bg-primary/90 hover:shadow-[0_0_10px_rgba(30,42,120,0.4)];
+  }
+  .btn-secondary {
+    @apply bg-secondary text-white px-6 py-2 rounded-lg font-medium transition-all hover:bg-secondary/90 hover:shadow-[0_0_15px_rgba(0,200,255,0.6)];
+  }
+  
+  .hide-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+  .hide-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+}

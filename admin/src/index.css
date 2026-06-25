@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #1E2A78;
+  --color-secondary: #00C8FF;
+  
+  --font-poppins: "Poppins", sans-serif;
+  --font-montserrat: "Montserrat", sans-serif;
+}
+
+@layer base {
+  body {
+    @apply font-montserrat bg-gray-50 text-gray-900;
+  }
+}

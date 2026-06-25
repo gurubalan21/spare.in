@@ -1,0 +1,60 @@
+@import "tailwindcss";
+
+@theme {
+  --color-dark-bg: #070707;
+  --color-dark-card: #161616;
+  --color-dark-card-hover: #1B1B1B;
+  --color-dark-surface: #121212;
+  --color-accent-orange: #FF8C00;
+  --color-accent-orange-hover: #FF6B00;
+  --color-text-primary: #FFFFFF;
+  --color-text-secondary: #BDBDBD;
+  --color-text-muted: #8A8A8A;
+}
+
+body {
+  background-color: var(--color-dark-bg);
+  color: var(--color-text-primary);
+  margin: 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* Sneaker-style Utilities */
+.glass-nav {
+  background: rgba(7, 7, 7, 0.85);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.glow-orange {
+  box-shadow: 0 0 20px rgba(255, 140, 0, 0.3);
+}
+
+.glow-orange-border {
+  border: 1px solid rgba(255, 140, 0, 0.4);
+  box-shadow: 0 0 10px rgba(255, 140, 0, 0.1);
+}
+
+.luxury-card {
+  background-color: var(--color-dark-card);
+  border: 1px solid rgba(255, 255, 255, 0.04);
+  transition: all 0.3s ease;
+}
+
+.luxury-card:hover {
+  background-color: var(--color-dark-card-hover);
+  border-color: rgba(255, 140, 0, 0.5);
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5), 0 0 15px rgba(255, 140, 0, 0.1);
+  transform: translateY(-5px);
+}
+
+.hide-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+.hide-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
